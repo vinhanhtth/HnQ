@@ -1,0 +1,25 @@
+name: ct484_project
+description: A new Flutter project.
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.3 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  syncfusion_flutter_calendar: ^24.1.46 #Thêm gói SfCalendar
+  syncfusion_flutter_core: ^24.1.46
+  shared_preferences: ^2.2.2 # Thêm gói Shared Preferences để lưu trữ dữ liệu cục bộ cho app
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  intl: ^0.19.0
+flutter:
+  uses-material-design: true
